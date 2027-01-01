@@ -18,7 +18,7 @@ The picture shows the Petclinic of Jmix with one record changed to a dog, and an
 implementation 'io.github.automatio-co:automatio-jmix-starter:3.1.0'
 ```
 
-Make an API key at [automatio.ai](https://automatio.ai) under Settings. An account is free to start, with 1,000 credits and no card; paid plans start at $18 a month. Each question uses credits of the owner of the key, whoever asks it.
+Make an API key at [automatio.ai](https://automatio.ai) under Integrations, API keys, and switch on agent runs for it. An account is free to start, with 1,000 credits and no card; paid plans start at $18 a month. Each question uses credits of the owner of the key, whoever asks it.
 
 ```properties
 automatio.api-key=${AUTOMATIO_API_KEY}
