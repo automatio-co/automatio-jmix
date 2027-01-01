@@ -39,6 +39,7 @@ try {
   ok("no ids and no system attributes", !/[0-9a-f]{8}-[0-9a-f]{4}|version|created/i.test(text), text);
   await about.fill(text.split("\n").filter((line) => !line.startsWith("Owner")).join("\n"));
   await page.getByLabel("Your question").fill("Which inherited diseases should a vet look for in this breed?");
+  await page.waitForTimeout(1000);
   await page.screenshot({ path: `${pictures}/dialog.png` });
   await page.getByRole("button", { name: "Ask", exact: true }).click();
   await page.locator("vaadin-markdown a").first().waitFor();

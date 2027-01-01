@@ -1,1 +1,27 @@
-placeholder
+**Answer:** For a Beagle, a vet should look for the breed's DNA-testable inherited diseases — Musladin‑Lueke syndrome, Factor VII deficiency, Imerslund‑Gräsbeck syndrome, neonatal cerebellar cortical degeneration, primary open‑angle glaucoma and pyruvate kinase deficiency — plus the conditions the breed is screened for clinically: epilepsy, hip dysplasia, eye disease, thyroid disease and congenital heart defects.
+
+**Details that matter**
+
+- **Genetic panel (single DNA test bundle):** UC Davis's Veterinary Genetics Laboratory sells a Beagle health panel covering six inherited diseases: [Factor VII deficiency](https://vgl.ucdavis.edu/test/factor-vii-deficiency) (mild‑to‑moderate inherited clotting/bleeding disorder), [Imerslund‑Gräsbeck syndrome](https://vgl.ucdavis.edu/test/imerslund-grasbeck-syndrome) (B12 can't be absorbed through the gut), [Musladin‑Lueke syndrome](https://vgl.ucdavis.edu/test/musladin-lueke-syndrome) (connective‑tissue disease affecting multiple organ systems), [neonatal cerebellar cortical degeneration](https://vgl.ucdavis.edu/test/nccd-beagle) (incoordination and tremors in puppies), [primary open‑angle glaucoma](https://vgl.ucdavis.edu/test/poag-beagle) (ADAMTS10 mutation, raised eye pressure → vision loss) and [pyruvate kinase deficiency](https://vgl.ucdavis.edu/test/pkdef-dog) (inherited hemolytic anemia) — all on one page: [Beagle Health Panel, UC Davis VGL](https://vgl.ucdavis.edu/panel/beagle-health-panel).
+
+- **Official screening recommendations:** For choosing a genetically sound Beagle, OFA recommendations include screening for [hip dysplasia and Musladin‑Lueke syndrome](https://lbah.com/breed-disease/beagle-diseases/), with an [ACVO ophthalmologist eye exam registered with OFA/CERF](https://lbah.com/breed-disease/beagle-diseases/), and genetic testing for [autoimmune thyroiditis and cardiac disease](https://lbah.com/breed-disease/beagle-diseases/). A breed‑club summary of CHIC health testing also lists MLS, factor VII deficiency, Lafora epilepsy and neonatal cerebellar cortical degeneration as breed‑specific genetic tests ([Purina Pro Club CHIC overview, PDF](https://www.purinaproclub.com/sites/default/files/2021-09/BeagleUpdate_Fall2020_final.pdf)).
+
+- **Clinical signs to watch, by system** (Long Beach Animal Hospital): [epilepsy/seizures](https://lbah.com/breed-disease/beagle-diseases/), [bleeding disorders](https://lbah.com/breed-disease/beagle-diseases/) (easy bruising, slow clotting), [herniated/intervertebral discs](https://lbah.com/breed-disease/beagle-diseases/), [eye disease — microphthalmia, cataracts, glaucoma, progressive retinal atrophy, cherry eye](https://lbah.com/breed-disease/beagle-diseases/), [hypothyroidism](https://lbah.com/breed-disease/beagle-diseases/), [pulmonic stenosis heart defect](https://lbah.com/breed-disease/beagle-diseases/), and [hip dysplasia](https://lbah.com/breed-disease/beagle-diseases/).
+
+- **Age‑of‑onset picture** (VCA animal hospitals): congenital heart defects and cherry eye in puppies; MLS, epilepsy and hypothyroidism in adults; [intervertebral disc disease, degenerative joint disease and cataracts in seniors](https://vcacanada.com/know-your-pet/dog/breed/beagle) — with obesity noted as a breed trait that worsens joint and spinal problems.
+
+- One note on the material: the record's other details (e.g., the 1998 birthdate, ID number) don't change the answer — everything above follows from the breed, Beagle. If Bella were used for breeding, the DNA panel and OFA registrations are the items to do first; for a pet, the vet visit would focus on seizure history, gait/back pain, eye exam, thyroid and clotting history.
+
+**What I could not find or confirm**
+
+- The [WSAVA "Meet the Beagle" breed overview](https://wsava.org/updates/meet-the-beagle-update-your-knowledge/) was unreachable (bot‑check page instead of content), so I could not verify its breed‑condition list directly.
+- I could not confirm from OFA's own site which tests are required versus optional for Beagle CHIC certification (the claim is only from the secondhand breeder/club pages above).
+- I found no reliable public source giving prevalence percentages for each disease in Beagles, so I can't say how common each one is — only that they are recognised breed risks.
+
+**Sources**
+
+- [UC Davis Veterinary Genetics Laboratory — Beagle Health Panel](https://vgl.ucdavis.edu/panel/beagle-health-panel)
+- [Long Beach Animal Hospital — Common diseases of Beagle dogs](https://lbah.com/breed-disease/beagle-diseases/)
+- [VCA Canada Animal Hospitals — Beagle breed page](https://vcacanada.com/know-your-pet/dog/breed/beagle)
+- [Purina Pro Club — Beagle CHIC health testing (PDF)](https://www.purinaproclub.com/sites/default/files/2021-09/BeagleUpdate_Fall2020_final.pdf)
+- [WSAVA — Meet the Beagle (blocked, listed for completeness)](https://wsava.org/updates/meet-the-beagle-update-your-knowledge/)
