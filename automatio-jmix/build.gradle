@@ -1,5 +1,6 @@
 dependencies {
-    api 'io.github.automatio-co:automatio-vaadin:1.0.0'
+    // Jmix brings its own version of Vaadin.
+    api('io.github.automatio-co:automatio-vaadin:1.0.0') { exclude group: 'com.vaadin' }
     implementation 'io.jmix.core:jmix-core'
     implementation 'io.jmix.flowui:jmix-flowui'
 }
