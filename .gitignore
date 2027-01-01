@@ -1,0 +1,6 @@
+.gradle/
+build/
+out/
+petclinic/
+node_modules/
+sent.txt

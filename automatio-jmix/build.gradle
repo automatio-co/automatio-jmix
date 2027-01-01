@@ -1,0 +1,11 @@
+dependencies {
+    api 'io.github.automatio-co:automatio-vaadin:1.0.0'
+    implementation 'io.jmix.core:jmix-core'
+    implementation 'io.jmix.flowui:jmix-flowui'
+}
+
+configurations.configureEach {
+    exclude group: 'com.vaadin', module: 'hilla'
+    exclude group: 'com.vaadin', module: 'hilla-dev'
+    exclude group: 'com.vaadin', module: 'copilot'
+}

@@ -1,0 +1,62 @@
+buildscript {
+    repositories { gradlePluginPortal() }
+    dependencies { classpath 'io.jmix.gradle:jmix-gradle-plugin:3.1.1' }
+}
+
+subprojects {
+    apply plugin: 'java-library'
+    apply plugin: 'maven-publish'
+    apply plugin: 'io.jmix'
+
+    group = 'io.github.automatio-co'
+    version = '3.1.0'
+
+    repositories {
+        mavenCentral()
+        maven { url = 'https://global.repo.jmix.io/repository/public' }
+    }
+
+    jmix {
+        bomVersion = '3.1.1'
+        projectId = 'automatio'
+        entitiesEnhancing { enabled = false }
+    }
+
+    java {
+        withSourcesJar()
+        withJavadocJar()
+    }
+
+    tasks.withType(JavaCompile).configureEach {
+        options.encoding = 'UTF-8'
+        options.release = 21
+        options.compilerArgs.add('-parameters')
+    }
+
+    // The published POM names the versions, Gradle's own file would need the BOM of Jmix.
+    tasks.withType(GenerateModuleMetadata).configureEach { enabled = false }
+
+    publishing {
+        publications {
+            javaMaven(MavenPublication) {
+                from components.java
+                versionMapping {
+                    usage('java-api') { fromResolutionResult() }
+                    usage('java-runtime') { fromResolutionResult() }
+                }
+                pom {
+                    name = project.name
+                    description = 'Jmix add-on: ask an AI agent with a web search about a record, and get an answer with its sources.'
+                    url = 'https://github.com/automatio-co/automatio-jmix'
+                    organization { name = 'Automatio'; url = 'https://automatio.ai' }
+                    licenses { license { name = 'Apache-2.0'; url = 'https://www.apache.org/licenses/LICENSE-2.0.txt' } }
+                    developers { developer { name = 'Automatio'; email = 'support@automatio.ai'; organizationUrl = 'https://automatio.ai' } }
+                    scm {
+                        url = 'https://github.com/automatio-co/automatio-jmix'
+                        connection = 'scm:git:https://github.com/automatio-co/automatio-jmix.git'
+                    }
+                }
+            }
+        }
+    }
+}

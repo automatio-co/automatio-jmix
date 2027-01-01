@@ -1,0 +1,4 @@
+rootProject.name = 'automatio-jmix-addon'
+
+include 'automatio-jmix'
+include 'automatio-jmix-starter'
